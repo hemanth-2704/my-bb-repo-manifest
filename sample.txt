@@ -1,0 +1,3 @@
+Hi everyone,
+
+today we will perform Jenkins CI/CD pipeline.
